@@ -16,6 +16,7 @@
 		"titleBar.activeBackground": "#007fff",
 		"titleBar.activeForeground": "#e7e7e7",
 		"titleBar.inactiveBackground": "#007fff99",
+<<<<<<< HEAD
 		"titleBar.inactiveForeground": "#e7e7e799",
 		"activityBarTop.activeBackground": "#3399ff",
 		"activityBarTop.background": "#3399ff",
@@ -27,6 +28,9 @@
 		"activityBar.activeBorder": "#15202b",
 		"activityBarTop.activeBorder": "#15202b",
 		"statusBar.inactiveBackground": "#007fff"
+=======
+		"titleBar.inactiveForeground": "#e7e7e799"
+>>>>>>> 689e5cb34dffa59406e492b1ccf81eaa17b2f424
 	},
 	"peacock.color": "#007fff",
 	"[python]": {
